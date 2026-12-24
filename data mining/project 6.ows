@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="" description="">
+	<nodes>
+		<node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="File" position="(60.0, 104.0)" />
+		<node id="1" name="Select Columns" qualified_name="Orange.widgets.data.owselectcolumns.OWSelectAttributes" project_name="Orange3" version="" title="Select Columns" position="(192.0, 103.0)" />
+		<node id="2" name="Select Rows" qualified_name="Orange.widgets.data.owselectrows.OWSelectRows" project_name="Orange3" version="" title="Select Rows" position="(318.0, 104.0)" />
+		<node id="3" name="Impute" qualified_name="Orange.widgets.data.owimpute.OWImpute" project_name="Orange3" version="" title="Impute" position="(435.0, 110.0)" />
+		<node id="4" name="kNN" qualified_name="Orange.widgets.model.owknn.OWKNNLearner" project_name="Orange3" version="" title="kNN" position="(610.0, 57.0)" />
+		<node id="5" name="kNN" qualified_name="Orange.widgets.model.owknn.OWKNNLearner" project_name="Orange3" version="" title="kNN (1)" position="(605.0, 139.0)" />
+		<node id="6" name="kNN" qualified_name="Orange.widgets.model.owknn.OWKNNLearner" project_name="Orange3" version="" title="kNN (2)" position="(604.0, 233.0)" />
+		<node id="7" name="Test and Score" qualified_name="Orange.widgets.evaluate.owtestandscore.OWTestAndScore" project_name="Orange3" version="" title="Test and Score" position="(798.0, 119.0)" />
+		<node id="8" name="Confusion Matrix" qualified_name="Orange.widgets.evaluate.owconfusionmatrix.OWConfusionMatrix" project_name="Orange3" version="" title="Confusion Matrix" position="(900.0, 118.0)" />
+		<node id="9" name="kNN" qualified_name="Orange.widgets.model.owknn.OWKNNLearner" project_name="Orange3" version="" title="NN" position="(598.0, 332.0)" />
+		<node id="10" name="kNN" qualified_name="Orange.widgets.model.owknn.OWKNNLearner" project_name="Orange3" version="" title="kNN (4)" position="(595.0, 435.0)" />
+		<node id="11" name="Python Script" qualified_name="Orange.widgets.data.owpythonscript.OWPythonScript" project_name="Orange3" version="" title="Python Script" position="(595.0, 544.0)" />
+		<node id="12" name="Test and Score" qualified_name="Orange.widgets.evaluate.owtestandscore.OWTestAndScore" project_name="Orange3" version="" title="Test and Score (1)" position="(751.0, 492.0)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="1" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="1" source_node_id="1" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="2" source_node_id="2" sink_node_id="3" source_channel="Matching Data" sink_channel="Data" enabled="true" source_channel_id="matching_data" sink_channel_id="data" />
+		<link id="3" source_node_id="3" sink_node_id="4" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="4" source_node_id="3" sink_node_id="5" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="5" source_node_id="3" sink_node_id="6" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="6" source_node_id="4" sink_node_id="7" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+		<link id="7" source_node_id="5" sink_node_id="7" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+		<link id="8" source_node_id="6" sink_node_id="7" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+		<link id="9" source_node_id="7" sink_node_id="8" source_channel="Evaluation Results" sink_channel="Evaluation Results" enabled="true" source_channel_id="evaluations_results" sink_channel_id="evaluation_results" />
+		<link id="10" source_node_id="3" sink_node_id="9" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="11" source_node_id="3" sink_node_id="10" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="12" source_node_id="9" sink_node_id="7" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+		<link id="13" source_node_id="10" sink_node_id="7" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+		<link id="14" source_node_id="3" sink_node_id="11" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+		<link id="15" source_node_id="11" sink_node_id="12" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="train_data" />
+		<link id="16" source_node_id="5" sink_node_id="12" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="pickle">gASV0ggAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjAxyZWNlbnRfcGF0aHOUXZQojB5v
+cmFuZ2V3aWRnZXQudXRpbHMuZmlsZWRpYWxvZ3OUjApSZWNlbnRQYXRolJOUKYGUfZQojAdhYnNw
+YXRolIw5QzovVXNlcnMvU0NBRCBMQUIvRGVza3RvcC9kYXRhIG1pbmluZy9FeC4zLTcgZGF0YXNl
+dC54bHN4lIwGcHJlZml4lIwHYmFzZWRpcpSMB3JlbHBhdGiUjBNFeC4zLTcgZGF0YXNldC54bHN4
+lIwFdGl0bGWUjACUjAVzaGVldJRoEIwLZmlsZV9mb3JtYXSUTnViaAYpgZR9lChoCYw3QzovVXNl
+cnMvU0NBRCBMQUIvRGVza3RvcC9kYXRhIG1pbmluZy9FeC4yIGRhdGFzZXQueGxzeJRoC2gMaA2M
+EUV4LjIgZGF0YXNldC54bHN4lGgPaBBoEWgQaBJOdWJoBimBlH2UKGgJjCxDOi9Vc2Vycy9TQ0FE
+IExBQi9Eb3dubG9hZHMvc3R1ZGVudCAoMSkueGxzeJRoC05oDU5oD2gQaBFoEGgSTnViaAYpgZR9
+lChoCYwrQzovVXNlcnMvU0NBRCBMQUIvRG93bmxvYWRzL3N0dWRlbnQgKDMpLmNzdpRoC05oDU5o
+D2gQaBFoEGgSTnViaAYpgZR9lChoCYxaQzovVXNlcnMvU0NBRCBMQUIvQXBwRGF0YS9Mb2NhbC9Q
+cm9ncmFtcy9PcmFuZ2UvTGliL3NpdGUtcGFja2FnZXMvT3JhbmdlL2RhdGFzZXRzL2lyaXMudGFi
+lGgLjA9zYW1wbGUtZGF0YXNldHOUaA2MCGlyaXMudGFilGgPaBBoEWgQaBJOdWJoBimBlH2UKGgJ
+jF1DOi9Vc2Vycy9TQ0FEIExBQi9BcHBEYXRhL0xvY2FsL1Byb2dyYW1zL09yYW5nZS9MaWIvc2l0
+ZS1wYWNrYWdlcy9PcmFuZ2UvZGF0YXNldHMvdGl0YW5pYy50YWKUaAtoIGgNjAt0aXRhbmljLnRh
+YpRoD2gQaBFoEGgSTnViaAYpgZR9lChoCYxdQzovVXNlcnMvU0NBRCBMQUIvQXBwRGF0YS9Mb2Nh
+bC9Qcm9ncmFtcy9PcmFuZ2UvTGliL3NpdGUtcGFja2FnZXMvT3JhbmdlL2RhdGFzZXRzL2hvdXNp
+bmcudGFilGgLaCBoDYwLaG91c2luZy50YWKUaA9oEGgRaBBoEk51YmgGKYGUfZQoaAmMY0M6L1Vz
+ZXJzL1NDQUQgTEFCL0FwcERhdGEvTG9jYWwvUHJvZ3JhbXMvT3JhbmdlL0xpYi9zaXRlLXBhY2th
+Z2VzL09yYW5nZS9kYXRhc2V0cy9oZWFydF9kaXNlYXNlLnRhYpRoC2ggaA2MEWhlYXJ0X2Rpc2Vh
+c2UudGFilGgPaBBoEWgQaBJOdWJoBimBlH2UKGgJjGRDOi9Vc2Vycy9TQ0FEIExBQi9BcHBEYXRh
+L0xvY2FsL1Byb2dyYW1zL09yYW5nZS9MaWIvc2l0ZS1wYWNrYWdlcy9PcmFuZ2UvZGF0YXNldHMv
+YnJvd24tc2VsZWN0ZWQudGFilGgLaCBoDYwSYnJvd24tc2VsZWN0ZWQudGFilGgPaBBoEWgQaBJO
+dWJoBimBlH2UKGgJjFlDOi9Vc2Vycy9TQ0FEIExBQi9BcHBEYXRhL0xvY2FsL1Byb2dyYW1zL09y
+YW5nZS9MaWIvc2l0ZS1wYWNrYWdlcy9PcmFuZ2UvZGF0YXNldHMvem9vLnRhYpRoC2ggaA2MB3pv
+by50YWKUaA9oEGgRaBBoEk51YmWMC3JlY2VudF91cmxzlF2UjBNzYXZlZFdpZGdldEdlb21ldHJ5
+lENCAdnQywADAAAAAAF+AAAAKgAAA9cAAAKIAAABfwAAAEkAAAPWAAAChwAAAAAAAAAABVYAAAF/
+AAAASQAAA9YAAAKHlIwLc2hlZXRfbmFtZXOUfZSMBnNvdXJjZZRLAIwDdXJslGgQjA1kb21haW5f
+ZWRpdG9ylH2UjAtfX3ZlcnNpb25fX5RLAYwQY29udGV4dF9zZXR0aW5nc5RdlIwVb3Jhbmdld2lk
+Z2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVzlH2UKIwJdmFyaWFibGVzlF2U
+aD59lGhKXZQoXZQojANBZ2WUjBRPcmFuZ2UuZGF0YS52YXJpYWJsZZSMEkNvbnRpbnVvdXNWYXJp
+YWJsZZSTlEsAaBCIZV2UKIwGR2VuZGVylGhQjBBEaXNjcmV0ZVZhcmlhYmxllJOUSwCMDEZlbWFs
+ZSwgTWFsZZSJZV2UKIwKQXR0ZW5kYW5jZZRoUksAaBCIZV2UKIwOSW50ZXJuYWxfTWFya3OUaFJL
+AGgQiGVdlCiMEEFzc2lnbm1lbnRfTWFya3OUaFJLAGgQiGVdlCiMCkV4YW1fTWFya3OUaFJLAGgQ
+iGVdlCiMC1RvdGFsX01hcmtzlGhSSwBoEIhlXZQojAZSZXN1bHSUaFZLAIwKRmFpbCwgUGFzc5SJ
+ZV2UKIwKU3R1ZGVudF9JRJRoUIwOU3RyaW5nVmFyaWFibGWUk5RLAmgQiWVdlCiMBE5hbWWUaGhL
+AmgQiWVlc2hASwF1jAphdHRyaWJ1dGVzlCiMA0FnZZRLAoaUjAZHZW5kZXKUXZQojAZGZW1hbGWU
+jARNYWxllGWGlIwKQXR0ZW5kYW5jZZRLAoaUjA5JbnRlcm5hbF9NYXJrc5RLAoaUjBBBc3NpZ25t
+ZW50X01hcmtzlEsChpSMCkV4YW1fTWFya3OUSwKGlIwLVG90YWxfTWFya3OUSwKGlIwGUmVzdWx0
+lF2UKIwERmFpbJSMBFBhc3OUZYaUdJSMBW1ldGFzlIwKU3R1ZGVudF9JRJRLA4aUjAROYW1llEsD
+hpSGlIwKY2xhc3NfdmFyc5QpjBJtb2RpZmllZF92YXJpYWJsZXOUXZR1YmF1Lg==
+</properties>
+		<properties node_id="1" format="pickle">gASVdAIAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNpZ25v
+cmVfbmV3X2ZlYXR1cmVzlImME3NhdmVkV2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAAAX4AAAAd
+AAAD1wAAApQAAAF/AAAAPAAAA9YAAAKTAAAAAAAAAAAFVgAAAX8AAAA8AAAD1gAAApOUjBJ1c2Vf
+aW5wdXRfZmVhdHVyZXOUiYwLX192ZXJzaW9uX1+USwGMEGNvbnRleHRfc2V0dGluZ3OUXZSMFW9y
+YW5nZXdpZGdldC5zZXR0aW5nc5SMB0NvbnRleHSUk5QpgZR9lCiMBnZhbHVlc5R9lCiMEWRvbWFp
+bl9yb2xlX2hpbnRzlH2UKIwLVG90YWxfTWFya3OUSwKGlIwJYXZhaWxhYmxllEsAhpSMBkdlbmRl
+cpRLAYaUjAlhdHRyaWJ1dGWUSwCGlIwKQXR0ZW5kYW5jZZRLAoaUaBlLAYaUjA5JbnRlcm5hbF9N
+YXJrc5RLAoaUaBlLAoaUjBBBc3NpZ25tZW50X01hcmtzlEsChpRoGUsDhpSMCkV4YW1fTWFya3OU
+SwKGlGgZSwSGlIwDQWdllEsChpRoGUsFhpSMBlJlc3VsdJRLAYaUjAVjbGFzc5RLAIaUjApTdHVk
+ZW50X0lElEsDhpSMBG1ldGGUSwCGlIwETmFtZZRLA4aUaDBLAYaUdUr+////hpRoB0sBdYwKYXR0
+cmlidXRlc5R9lChoJ0sCaBdLAWgbSwJoHksCaCFLAmgkSwJoE0sCaCpLAXWMBW1ldGFzlH2UKGgu
+SwNoMksDdXViYXUu
+</properties>
+		<properties node_id="2" format="pickle">gASVAgMAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBBwdXJn
+ZV9hdHRyaWJ1dGVzlImMDXB1cmdlX2NsYXNzZXOUiYwTc2F2ZWRXaWRnZXRHZW9tZXRyeZRDQgHZ
+0MsAAwAAAAABfgAAAIEAAAPXAAACMAAAAX8AAACgAAAD1gAAAi8AAAAAAAAAAAVWAAABfwAAAKAA
+AAPWAAACL5SMEHVwZGF0ZV9vbl9jaGFuZ2WUiIwLX192ZXJzaW9uX1+USwKMEGNvbnRleHRfc2V0
+dGluZ3OUXZQojBVvcmFuZ2V3aWRnZXQuc2V0dGluZ3OUjAdDb250ZXh0lJOUKYGUfZQojAZ2YWx1
+ZXOUfZQojApjb25kaXRpb25zlF2UKIwKQXR0ZW5kYW5jZZRLAksDXZRHQFkAAAAAAABhdJRhaAhL
+AnWMCmF0dHJpYnV0ZXOUfZQojAZHZW5kZXKUSwFoFEsCjA5JbnRlcm5hbF9NYXJrc5RLAowQQXNz
+aWdubWVudF9NYXJrc5RLAowKRXhhbV9NYXJrc5RLAowGUmVzdWx0lEsBjANBZ2WUSwJ1jAVtZXRh
+c5R9lCiMClN0dWRlbnRfSUSUSwOMBE5hbWWUSwN1dWJoDSmBlH2UKGgQfZQoaBJdlChoFEsCSwNd
+lEdAWQAAAAAAAGF0lGFoCEsCdWgXfZQoaBlLAWgUSwJoGksCaBtLAmgcSwJoHksCdWgffZQoaCFL
+A2giSwN1dWJoDSmBlH2UKGgQfZQoaBJdlChoFEsCSwNdlEdAWQAAAAAAAGF0lGFoCEsCdWgXfZQo
+aBlLAWgUSwJoGksCaBtLAmgcSwJoHUsBaB5LAowLVG90YWxfTWFya3OUSwJ1aB99lChoIUsDaCJL
+A3V1YmgNKYGUfZQoaBB9lChoEl2UKGgUSwJLA12UR0BZAAAAAAAAYXSUYWgISwJ1aBd9lChoGUsB
+aBRLAmgaSwJoG0sCaBxLAmgdSwF1aB99lChoIUsDaCJLA3V1YmV1Lg==
+</properties>
+		<properties node_id="3" format="pickle">gASV6AIAAAAAAAB9lCiMFV9kZWZhdWx0X21ldGhvZF9pbmRleJRLAowKYXV0b2NvbW1pdJSIjBJj
+b250cm9sQXJlYVZpc2libGWUiIwVZGVmYXVsdF9udW1lcmljX3ZhbHVllEcAAAAAAAAAAIwMZGVm
+YXVsdF90aW1llEsAjBNzYXZlZFdpZGdldEdlb21ldHJ5lENCAdnQywADAAAAAAGoAAAAWwAAA64A
+AAJWAAABqQAAAHoAAAOtAAACVQAAAAAAAAAABVYAAAGpAAAAegAAA60AAAJVlIwLX192ZXJzaW9u
+X1+USwGMEGNvbnRleHRfc2V0dGluZ3OUXZQojBVvcmFuZ2V3aWRnZXQuc2V0dGluZ3OUjAdDb250
+ZXh0lJOUKYGUfZQojAZ2YWx1ZXOUfZQojBpfdmFyaWFibGVfaW1wdXRhdGlvbl9zdGF0ZZR9lEr8
+////hpRoCEsBdYwKYXR0cmlidXRlc5R9lCiMBkdlbmRlcpRLAYwKQXR0ZW5kYW5jZZRLAowOSW50
+ZXJuYWxfTWFya3OUSwKMEEFzc2lnbm1lbnRfTWFya3OUSwKMCkV4YW1fTWFya3OUSwKMBlJlc3Vs
+dJRLAYwDQWdllEsCdYwFbWV0YXOUfZQojApTdHVkZW50X0lElEsDjAROYW1llEsDdXViaA0pgZR9
+lChoEH2UKGgSfZRK/P///4aUaAhLAXVoFX2UKGgXSwFoGEsCaBlLAmgaSwJoG0sCaB1LAnVoHn2U
+KGggSwNoIUsDdXViaA0pgZR9lChoEH2UKGgSfZRK/P///4aUaAhLAXVoFX2UKGgXSwFoGEsCaBlL
+AmgaSwJoG0sCaBxLAWgdSwKMC1RvdGFsX01hcmtzlEsCdWgefZQoaCBLA2ghSwN1dWJoDSmBlH2U
+KGgQfZQoaBJ9lEr8////hpRoCEsBdWgVfZQoaBdLAWgYSwJoGUsCaBpLAmgbSwJoHEsBdWgefZQo
+aCBLA2ghSwN1dWJldS4=
+</properties>
+		<properties node_id="4" format="literal">{'auto_apply': True, 'controlAreaVisible': True, 'learner_name': 'knn(k=3)', 'metric_index': 0, 'n_neighbors': 3, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02:\x00\x00\x00\xdb\x00\x00\x03\x1c\x00\x00\x01\xd7\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6', 'weight_index': 0, '__version__': 1}</properties>
+		<properties node_id="5" format="literal">{'auto_apply': True, 'controlAreaVisible': True, 'learner_name': 'knn(k=5)', 'metric_index': 0, 'n_neighbors': 5, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02:\x00\x00\x00\xdb\x00\x00\x03\x1c\x00\x00\x01\xd7\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6', 'weight_index': 0, '__version__': 1}</properties>
+		<properties node_id="6" format="literal">{'auto_apply': True, 'controlAreaVisible': True, 'learner_name': 'knn(k=5)', 'metric_index': 0, 'n_neighbors': 5, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02:\x00\x00\x00\xdb\x00\x00\x03\x1c\x00\x00\x01\xd7\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6', 'weight_index': 0, '__version__': 1}</properties>
+		<properties node_id="7" format="literal">{'comparison_criterion': 0, 'controlAreaVisible': True, 'cv_stratified': True, 'n_folds': 2, 'n_repeats': 3, 'resampling': 0, 'rope': 0.1, 'sample_size': 9, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x00\xb9\x00\x00\x00\x95\x00\x00\x03\x07\x00\x00\x02\xa8\x00\x00\x00\xba\x00\x00\x00\xb4\x00\x00\x03\x06\x00\x00\x02\xa7\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x00\xba\x00\x00\x00\xb4\x00\x00\x03\x06\x00\x00\x02\xa7', 'shuffle_stratified': True, 'use_rope': False, 'score_table': {'show_score_hints': {'Model_': True, 'Train_': False, 'Test_': False, 'CA': True, 'PrecisionRecallFSupport': True, 'TargetScore': True, 'Precision': True, 'Recall': True, 'F1': True, 'AUC': True, 'LogLoss': False, 'Specificity': False, 'MatthewsCorrCoefficient': True, 'MSE': True, 'RMSE': True, 'MAE': True, 'MAPE': True, 'SMAPE': True, 'R2': True, 'CVRMSE': False, 'ClusteringScore': True, 'Silhouette': True, 'AdjustedMutualInfoScore': True}}, '__version__': 4, 'context_settings': []}</properties>
+		<properties node_id="8" format="pickle">gASVOwEAAAAAAAB9lCiMEmFwcGVuZF9wcmVkaWN0aW9uc5SIjBRhcHBlbmRfcHJvYmFiaWxpdGll
+c5SIjAphdXRvY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZlZFdpZGdldEdlb21l
+dHJ5lENCAdnQywADAAAAAAEzAAAAnwAABCIAAAISAAABNAAAAL4AAAQhAAACEQAAAAAAAAAABVYA
+AAE0AAAAvgAABCEAAAIRlIwQc2VsZWN0ZWRfbGVhcm5lcpSMB2NvcHlyZWeUjA5fcmVjb25zdHJ1
+Y3RvcpSTlIwIYnVpbHRpbnOUjARsaXN0lJOUaA0ph5RSlEsAYYwRc2VsZWN0ZWRfcXVhbnRpdHmU
+SwGMC19fdmVyc2lvbl9flEsBjBBjb250ZXh0X3NldHRpbmdzlF2UdS4=
+</properties>
+		<properties node_id="9" format="literal">{'auto_apply': True, 'controlAreaVisible': True, 'learner_name': '', 'metric_index': 0, 'n_neighbors': 5, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02:\x00\x00\x00\xdb\x00\x00\x03\x1c\x00\x00\x01\xd7\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6', 'weight_index': 0, '__version__': 1}</properties>
+		<properties node_id="10" format="literal">{'auto_apply': True, 'controlAreaVisible': True, 'learner_name': '', 'metric_index': 0, 'n_neighbors': 5, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x02:\x00\x00\x00\xdb\x00\x00\x03\x1c\x00\x00\x01\xd7\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x02;\x00\x00\x00\xfa\x00\x00\x03\x1b\x00\x00\x01\xd6', 'weight_index': 0, '__version__': 1}</properties>
+		<properties node_id="11" format="literal">{'controlAreaVisible': True, 'currentScriptIndex': 0, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x01\x1a\x00\x00\x00I\x00\x00\x04;\x00\x00\x02h\x00\x00\x01\x1b\x00\x00\x00h\x00\x00\x04:\x00\x00\x02g\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x01\x1b\x00\x00\x00h\x00\x00\x04:\x00\x00\x02g', 'scriptLibrary': [{'name': 'Table from numpy', 'script': '# ---- Genetic Algorithm: feature selection for kNN (Python Script widget) ----\nimport numpy as np\nfrom sklearn.neighbors import KNeighborsClassifier\nfrom sklearn.model_selection import RepeatedStratifiedKFold, cross_val_score\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.pipeline import make_pipeline\nfrom Orange.data import Domain\n \nX = in_data.X                      # numbers only (Gender is already 0/1)\ny = in_data.Y.astype(int)          # Result: 0 = Fail, 1 = Pass\nnames = [a.name for a in in_data.domain.attributes]\nn_genes = X.shape[1]\n \nPOP, GENS, P_CROSS, P_MUT = 12, 10, 0.8, 0.1\nrng = np.random.default_rng(1)\ncv = RepeatedStratifiedKFold(n_splits=5, n_repeats=3, random_state=1)\n \ndef fitness(chrom):                # chrom = list of 0/1 genes\n    if chrom.sum() == 0:\n        return 0.0\n    model = make_pipeline(StandardScaler(), KNeighborsClassifier(5))\n    acc = cross_val_score(model, X[:, chrom == 1], y, cv=cv).mean()\n    return acc - 0.005 * chrom.sum()      # small penalty for every extra feature\n \npop = rng.integers(0, 2, (POP, n_genes))          # initial population\nfor g in range(GENS):\n    fit = np.array([fitness(c) for c in pop])\n    print("Generation %2d  best = %.3f   average = %.3f" % (g + 1, fit.max(), fit.mean()))\n    new = [pop[fit.argmax()].copy()]              # elitism: keep the best\n    while len(new) &lt; POP:\n        i, j = rng.integers(0, POP, 2); p1 = pop[i] if fit[i] &gt;= fit[j] else pop[j]   # selection\n        i, j = rng.integers(0, POP, 2); p2 = pop[i] if fit[i] &gt;= fit[j] else pop[j]\n        if rng.random() &lt; P_CROSS:                # one-point crossover\n            cut = rng.integers(1, n_genes)\n            c1 = np.r_[p1[:cut], p2[cut:]]\n        else:\n            c1 = p1.copy()\n        flip = rng.random(n_genes) &lt; P_MUT        # mutation\n        c1 = np.where(flip, 1 - c1, c1)\n        new.append(c1)\n    pop = np.array(new)\n \nfit = np.array([fitness(c) for c in pop]); best = pop[fit.argmax()]\nchosen = [n for n, b in zip(names, best) if b == 1]\nall_acc = cross_val_score(make_pipeline(StandardScaler(), KNeighborsClassifier(5)), X, y, cv=cv).mean()\nprint("Best chromosome :", best.tolist())\nprint("Selected features:", chosen)\nprint("kNN accuracy, all features    : %.3f" % all_acc)\nprint("kNN accuracy, selected subset : %.3f" % (fit.max() + 0.005 * best.sum()))\n \nkeep = [a for a, b in zip(in_data.domain.attributes, best) if b == 1]\nout_data = in_data.transform(Domain(keep, in_data.domain.class_vars, in_data.domain.metas))', 'filename': None}], 'scriptText': '# ---- Genetic Algorithm: feature selection for kNN (Python Script widget) ----\nimport numpy as np\nfrom sklearn.neighbors import KNeighborsClassifier\nfrom sklearn.model_selection import RepeatedStratifiedKFold, cross_val_score\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.pipeline import make_pipeline\nfrom Orange.data import Domain\n \nX = in_data.X                      # numbers only (Gender is already 0/1)\ny = in_data.Y.astype(int)          # Result: 0 = Fail, 1 = Pass\nnames = [a.name for a in in_data.domain.attributes]\nn_genes = X.shape[1]\n \nPOP, GENS, P_CROSS, P_MUT = 12, 10, 0.8, 0.1\nrng = np.random.default_rng(1)\ncv = RepeatedStratifiedKFold(n_splits=5, n_repeats=3, random_state=1)\n \ndef fitness(chrom):                # chrom = list of 0/1 genes\n    if chrom.sum() == 0:\n        return 0.0\n    model = make_pipeline(StandardScaler(), KNeighborsClassifier(5))\n    acc = cross_val_score(model, X[:, chrom == 1], y, cv=cv).mean()\n    return acc - 0.005 * chrom.sum()      # small penalty for every extra feature\n \npop = rng.integers(0, 2, (POP, n_genes))          # initial population\nfor g in range(GENS):\n    fit = np.array([fitness(c) for c in pop])\n    print("Generation %2d  best = %.3f   average = %.3f" % (g + 1, fit.max(), fit.mean()))\n    new = [pop[fit.argmax()].copy()]              # elitism: keep the best\n    while len(new) &lt; POP:\n        i, j = rng.integers(0, POP, 2); p1 = pop[i] if fit[i] &gt;= fit[j] else pop[j]   # selection\n        i, j = rng.integers(0, POP, 2); p2 = pop[i] if fit[i] &gt;= fit[j] else pop[j]\n        if rng.random() &lt; P_CROSS:                # one-point crossover\n            cut = rng.integers(1, n_genes)\n            c1 = np.r_[p1[:cut], p2[cut:]]\n        else:\n            c1 = p1.copy()\n        flip = rng.random(n_genes) &lt; P_MUT        # mutation\n        c1 = np.where(flip, 1 - c1, c1)\n        new.append(c1)\n    pop = np.array(new)\n \nfit = np.array([fitness(c) for c in pop]); best = pop[fit.argmax()]\nchosen = [n for n, b in zip(names, best) if b == 1]\nall_acc = cross_val_score(make_pipeline(StandardScaler(), KNeighborsClassifier(5)), X, y, cv=cv).mean()\nprint("Best chromosome :", best.tolist())\nprint("Selected features:", chosen)\nprint("kNN accuracy, all features    : %.3f" % all_acc)\nprint("kNN accuracy, selected subset : %.3f" % (fit.max() + 0.005 * best.sum()))\n \nkeep = [a for a, b in zip(in_data.domain.attributes, best) if b == 1]\nout_data = in_data.transform(Domain(keep, in_data.domain.class_vars, in_data.domain.metas))', 'splitterState': b'\x00\x00\x00\xff\x00\x00\x00\x01\x00\x00\x00\x02\x00\x00\x00\x9f\x00\x00\x00`\x01\xff\xff\xff\xff\x01\x00\x00\x00\x02\x00', 'vimModeEnabled': True, '__version__': 2}</properties>
+		<properties node_id="12" format="pickle">gASVtQMAAAAAAAB9lCiMFGNvbXBhcmlzb25fY3JpdGVyaW9ulEsAjBJjb250cm9sQXJlYVZpc2li
+bGWUiIwNY3Zfc3RyYXRpZmllZJSIjAduX2ZvbGRzlEsDjAluX3JlcGVhdHOUSwOMCnJlc2FtcGxp
+bmeUSwCMBHJvcGWURz+5mZmZmZmajAtzYW1wbGVfc2l6ZZRLCYwTc2F2ZWRXaWRnZXRHZW9tZXRy
+eZRDQgHZ0MsAAwAAAAAAuQAAAJUAAAMHAAACqAAAALoAAAC0AAADBgAAAqcAAAAAAAAAAAVWAAAA
+ugAAALQAAAMGAAACp5SMEnNodWZmbGVfc3RyYXRpZmllZJSIjAh1c2Vfcm9wZZSJjAtzY29yZV90
+YWJsZZR9lIwQc2hvd19zY29yZV9oaW50c5R9lCiMBk1vZGVsX5SIjAZUcmFpbl+UiYwFVGVzdF+U
+iYwCQ0GUiIwXUHJlY2lzaW9uUmVjYWxsRlN1cHBvcnSUiIwLVGFyZ2V0U2NvcmWUiIwJUHJlY2lz
+aW9ulIiMBlJlY2FsbJSIjAJGMZSIjANBVUOUiIwHTG9nTG9zc5SJjAtTcGVjaWZpY2l0eZSJjBdN
+YXR0aGV3c0NvcnJDb2VmZmljaWVudJSIjANNU0WUiIwEUk1TRZSIjANNQUWUiIwETUFQRZSIjAVT
+TUFQRZSIjAJSMpSIjAZDVlJNU0WUiYwPQ2x1c3RlcmluZ1Njb3JllIiMClNpbGhvdWV0dGWUiIwX
+QWRqdXN0ZWRNdXR1YWxJbmZvU2NvcmWUiHVzjAtfX3ZlcnNpb25fX5RLBIwQY29udGV4dF9zZXR0
+aW5nc5RdlIwVb3Jhbmdld2lkZ2V0LnNldHRpbmdzlIwHQ29udGV4dJSTlCmBlH2UKIwGdmFsdWVz
+lH2UKIwPY2xhc3Nfc2VsZWN0aW9ulIwhKE5vbmUsIHNob3cgYXZlcmFnZSBvdmVyIGNsYXNzZXMp
+lEr/////hpSMDGZvbGRfZmVhdHVyZZROSv7///+GlIwVZm9sZF9mZWF0dXJlX3NlbGVjdGVklIlK
+/v///4aUaA19lGgoSwR1jAphdHRyaWJ1dGVzlIwOSW50ZXJuYWxfTWFya3OUSwKGlIwQQXNzaWdu
+bWVudF9NYXJrc5RLAoaUjApFeGFtX01hcmtzlEsChpSHlIwFbWV0YXOUjApTdHVkZW50X0lElEsD
+hpSMBE5hbWWUSwOGlIaUjApjbGFzc192YXJzlIwGUmVzdWx0lEsBhpSFlHViYXUu
+</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
